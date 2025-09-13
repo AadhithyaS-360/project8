@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header, footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  border-bottom: 5px solid #00bcd4;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.product-info {
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 2px solid #00bcd4;
+  border-radius: 30px;
+}
+
+.cta-btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.cta-btn:hover {
+  background-color: #0097a7;
+}
+
+.signup-form {
+  padding: 20px;
+  border: 2px dashed #4caf50;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.submit-btn {
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background-color: #388e3c;
+}
+
+@media (max-width: 600px) {
+  .product-info, .signup-form {
+    padding: 15px;
+  }
+
+  .cta-btn, .submit-btn {
+    width: 100%;
+    font-size: 18px;
+  }
+}
+.signup-form {
+  width: 100%;
+  padding: 12px;
+  background: #021e3b;
+  color: #fff;
+  font-size: 16px;
+  border:none;
+  border-radius: 30px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s, transform 0.1s;
+}
+.cta-btn{
+  width: 50%;
+  padding: 12px;
+  background: #021e3b;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s, transform 0.1s;
+  transform: scale(0.95);
+}
+.cta-btn:hover, .signup-form:hover {
+  background: #044191;
+  transform: scale(1);
+}
+.cta-btn:active , .submit-btn:active {
+  transform: scale(0.95);
+}
